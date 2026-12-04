@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Справочник пользователей</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">ПРАКТИЧЕСКОЕ ЗАДАНИЕ 3Б · Выполнила Кукунова Мария </p>
+      <h1>Справочник пользователей</h1>
+      <p class="intro">Найдите пользователя и посмотрите его последние публикации.</p>
+    </header>
+    <section class="toolbar" aria-label="Управление справочником">
+      <button id="load-users" type="button">Загрузить пользователей</button>
+      <div class="search-field">
+        <label for="search">Поиск по имени</label>
+        <input id="search" type="search" placeholder="Например, Leanne" autocomplete="off" disabled>
+      </div>
+    </section>
+    <div class="layout">
+      <section aria-labelledby="users-heading">
+        <div class="section-heading"><h2 id="users-heading">Пользователи</h2><span id="user-count" class="badge">0</span></div>
+        <p id="users-status" class="status" role="status" aria-live="polite">Нажмите «Загрузить пользователей», чтобы начать.</p>
+        <div id="users-list" class="users-grid" aria-busy="false"></div>
+      </section>
+      <section class="posts-panel" aria-labelledby="posts-heading">
+        <h2 id="posts-heading">Публикации</h2>
+        <p id="posts-status" class="status" role="status" aria-live="polite">Выберите пользователя, чтобы увидеть его публикации.</p>
+        <div id="posts-list" aria-busy="false"></div>
+        <button id="retry-posts" class="secondary" type="button" hidden>Повторить загрузку публикаций</button>
+      </section>
+    </div>
+    <footer>Учебный проект · HTML, CSS и JavaScript · JSONPlaceholder</footer>
+  </main>
+</body>
+</html>
